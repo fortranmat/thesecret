@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — The Secret</title>
+  <meta name="description" content="Connect with The Secret. Reach us at seva@aeiou.in. Questions, seekers, collaboration, or simply to share your experience.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">The Secret<span>Law of Attraction</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="science.html">Science</a></li>
+      <li><a href="vedas.html">Vedas</a></li>
+      <li><a href="practice.html">Practice</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container-narrow">
+    <span class="section-label">Connect</span>
+    <h1>Every Question<br>Is the Universe Asking Itself</h1>
+    <p>We read every message. We respond from stillness, not urgency. You will hear from us.</p>
+  </div>
+</section>
+
+<section class="section-pad">
+  <div class="container">
+
+    <div style="display:grid; grid-template-columns: 1fr 1.6fr; gap:5rem; align-items:start; flex-wrap:wrap">
+
+      <!-- LEFT: INFO -->
+      <div>
+        <div class="reveal">
+          <span class="section-label">Reach Us Directly</span>
+          <h2 style="font-size:1.6rem; margin-bottom:1.5rem">seva@aeiou.in</h2>
+          <p style="color:var(--muted); font-size:1rem; line-height:1.8; margin-bottom:2.5rem">
+            <em>Seva</em> means selfless service in Sanskrit.<br>
+            That is what this is — a space of service, for seekers, by seekers.
+          </p>
+        </div>
+
+        <div class="reveal" style="margin-bottom:2rem">
+          <div class="card" style="padding:2rem">
+            <h4 style="margin-bottom:1rem">📬 Write to Us If You...</h4>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:0.8rem">
+              <li style="font-size:0.95rem; color:var(--muted); padding-left:1.5rem; position:relative">
+                <span style="position:absolute;left:0;color:var(--gold)">✦</span>
+                Have a question about the teachings
+              </li>
+              <li style="font-size:0.95rem; color:var(--muted); padding-left:1.5rem; position:relative">
+                <span style="position:absolute;left:0;color:var(--gold)">✦</span>
+                Want to share a manifestation experience
+              </li>
+              <li style="font-size:0.95rem; color:var(--muted); padding-left:1.5rem; position:relative">
+                <span style="position:absolute;left:0;color:var(--gold)">✦</span>
+                Are a seeker looking for a guide or community
+              </li>
+              <li style="font-size:0.95rem; color:var(--muted); padding-left:1.5rem; position:relative">
+                <span style="position:absolute;left:0;color:var(--gold)">✦</span>
+                Wish to collaborate on content or teachings
+              </li>
+              <li style="font-size:0.95rem; color:var(--muted); padding-left:1.5rem; position:relative">
+                <span style="position:absolute;left:0;color:var(--gold)">✦</span>
+                Simply feel called to connect — that is reason enough
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="blockquote">
+            <p style="font-size:1.05rem">"When you are ready to receive, the teacher appears. You reaching out — is not coincidence."</p>
+            <cite>— The Secret</cite>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-top:2.5rem">
+          <span class="section-label" style="margin-bottom:0.8rem; display:block">The Intention Behind This Space</span>
+          <p style="font-size:0.95rem; color:var(--muted); line-height:1.8">
+            This is not a product. Not a service. Not a course with a checkout button.
+            It is a <em>space</em> — held open for anyone who feels the pull of the question:
+            <span style="color:var(--gold-l); font-style:italic">"Is there more to life than what I have been told?"</span>
+          </p>
+          <p style="font-size:0.95rem; color:var(--muted); line-height:1.8; margin-top:1rem">
+            The answer is already known to you. We are here to confirm what you always felt was true.
+          </p>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="reveal">
+        <div class="card" style="padding:3rem">
+          <h3 style="margin-bottom:0.5rem; font-size:1.3rem">Send a Message</h3>
+          <p style="font-size:0.9rem; color:var(--muted); margin-bottom:2.5rem">
+            All fields are optional except email. Say as much or as little as you wish.
+          </p>
+
+          <div id="form-msg" class="form-msg"></div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+
+            <div class="form-two">
+              <div class="form-group">
+                <label for="f-name">Your Name</label>
+                <input type="text" id="f-name" name="name" placeholder="What shall we call you?">
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email Address *</label>
+                <input type="email" id="f-email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-subject">Subject</label>
+              <select id="f-subject" name="subject">
+                <option value="">Choose a topic…</option>
+                <option value="question">A question about the teachings</option>
+                <option value="experience">I want to share an experience</option>
+                <option value="guidance">Seeking guidance or community</option>
+                <option value="collaboration">Collaboration or contribution</option>
+                <option value="other">Something else entirely</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="f-message">Your Message</label>
+              <textarea id="f-message" name="message" placeholder="Write freely. There is no wrong thing to say here. The universe brought you to this page for a reason."></textarea>
+            </div>
+
+            <div class="form-group" style="flex-direction:row; align-items:flex-start; gap:0.8rem">
+              <input type="checkbox" id="f-consent" name="consent" style="width:16px; height:16px; margin-top:3px; flex-shrink:0; accent-color:var(--gold); background:transparent; border:1px solid var(--border);">
+              <label for="f-consent" style="font-size:0.75rem; letter-spacing:0.1em; text-transform:none; color:var(--muted); line-height:1.6; cursor:pointer">
+                I understand that this is a sacred space. I am reaching out with honest intention.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-filled" style="width:100%; text-align:center; padding:1.1rem">
+              Send Message ✦
+            </button>
+
+            <p style="font-size:0.75rem; color:var(--dim); text-align:center; margin-top:1rem; font-family:var(--font-ui); letter-spacing:0.05em">
+              Or write directly to &nbsp;
+              <a href="mailto:seva@aeiou.in" style="color:var(--gold-d)">seva@aeiou.in</a>
+            </p>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CLOSING QUOTE -->
+<section class="section-pad-sm" style="background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.04));">
+  <div class="container-narrow">
+    <div class="reveal" style="text-align:center; padding:3rem 0">
+      <div class="sanskrit-text" style="font-size:clamp(1.3rem,3vw,2rem)">नमस्ते</div>
+      <div class="sanskrit-meaning" style="margin-top:0.5rem; font-size:1rem">
+        Namaste — The light in me recognises and bows to the light in you
+      </div>
+      <div class="gold-line" style="margin:2rem auto"></div>
+      <p style="color:var(--muted); font-size:0.95rem; font-style:italic">
+        We are not separate. We never were.<br>
+        Until we meet again in form — we are already together in that which has no form.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <span class="footer-logo">✦ &nbsp; The Secret &nbsp; ✦</span>
+    <ul class="footer-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="science.html">Science</a></li>
+      <li><a href="vedas.html">Vedas</a></li>
+      <li><a href="practice.html">Practice</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="footer-email"><a href="mailto:seva@aeiou.in">seva@aeiou.in</a></div>
+    <p class="footer-copy">&copy; 2025 The Secret · All that exists is One</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<style>
+  @media(max-width:768px){
+    .container > div { grid-template-columns: 1fr !important; gap: 3rem !important; }
+  }
+</style>
+</body>
+</html>
